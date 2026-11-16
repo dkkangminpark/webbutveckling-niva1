@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTMX</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+  </head>
+  <body>
+    <header hx-get="comp/header.html" hx-trigger="load" hx-swap="outerHTML"></header>
+    <main hx-get="comp/home.html" hx-trigger="load"></main>
+  </body>
+</html>
